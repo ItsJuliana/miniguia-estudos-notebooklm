@@ -1,8 +1,8 @@
 # miniguia-estudos-notebooklm
 
-Após aprender sobre IA (LLMs, tokens, databases, etc) e engenharia de prompts, estava na hora de desenvolver um projeto e colocar as habilidades adquiridas em pratica.
+Após aprender sobre IA (LLMs, tokens, databases, etc) e engenharia de prompts, estava na hora de desenvolver um projeto e colocar as habilidades adquiridas em prática. 
 
-Para isso, foi utilizado a plataforma NotebookLM com o objetivo de estudar e aprender sobre cubos mágicos. Este caderno temático terá como foco principal ensinar as fórmulas básicas de como resolver um cubo mágico, mas também tem suporte para ensinar fórmulas mais avançadas e como resolver outros modelos como o Pyraminx e o 4x4.
+Para isso, foi utilizada a plataforma NotebookLM com o objetivo de estudar e aprender sobre cubos mágicos. Este caderno temático terá como foco principal ensinar as fórmulas básicas de como resolver um cubo mágico, mas também tem suporte para ensinar fórmulas mais avançadas e como resolver outros modelos, como o Pyraminx e o 4x4.
 
 # Fontes:
 
